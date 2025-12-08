@@ -1,5 +1,8 @@
-# Reveal.js Quarterly Earnings — Publish Instructions
+# GA8_Q1
 
-## Files included
-- `index.html` — main Reveal page (loads `slides.md`)
-- `slides.md` — the Markdown slide deck with fragments, math, code and notes.
+
+# Quarterly Earnings — Interactive RevealJS
+
+Contact email: 23f2005444@ds.study.iitm.ac.in
+
+This repository contains an interactive Reveal.js presentation for the quarterly earnings report.
